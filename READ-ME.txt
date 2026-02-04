@@ -1,6 +1,6 @@
-  =>  Template Name    : Apex - Home Repair Website Template
+  =>  Template Name    : Stocker - Stock Market Website Template
 
-  =>  Template Link    : https://htmlcodex.com/home-repair-website-template
+  =>  Template Link    : https://htmlcodex.com/stock-market-website-template
 
   =>  Template License : https://htmlcodex.com/license (or read the LICENSE.txt file)
 
